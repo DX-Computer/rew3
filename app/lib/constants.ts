@@ -218,22 +218,22 @@ export const BOARD: BoardRow[] = [
   {
     name: "Video and media",
     replaces: "Livepeer",
-    test: "Operator never sees the content",
+    test: "Keep media private during processing",
   },
   {
     name: "Social",
     replaces: "Lens",
-    test: "Leave and leave nothing",
+    test: "Reach and talk with each other without platforms exploiting your data",
   },
   {
     name: "Data reads",
     replaces: "Indexers and RPC",
-    test: "Nobody learns what you read",
+    test: "Read without exposing your queries",
   },
   {
     name: "Exchange",
-    replaces: "A core swap protocol",
-    test: "Private orders, no front-running",
+    replaces: "Swap contracts",
+    test: "Private order execution",
   },
   {
     name: "Storage and front ends",
@@ -243,16 +243,16 @@ export const BOARD: BoardRow[] = [
   {
     name: "Keepers and price feeds",
     replaces: "Chainlink-style services",
-    test: "Many independent validators",
+    test: "Test observations against independent sources",
   },
   {
     name: "Lending",
-    replaces: "A core lending protocol",
-    test: "Depends on exchange and price feeds",
+    replaces: "Collateralized lending pools",
+    test: "Credit against productive capacity",
   },
   {
     name: "Bridges",
     replaces: "Bridge signers",
-    test: "No signer set",
+    test: "No standing signer set",
   },
 ];
